@@ -1,16 +1,13 @@
-## Hi there 👋
+Hello All,
 
-<!--
-**parmjitv/parmjitv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a senior application developer with experiences across a variety of industry settings. I have been involved in all aspects of the software development lifecycle, including the gathering of requirements, QA testing, and production deployment and support. 
 
-Here are some ideas to get you started:
+My specialty is web and mobile development using the Microsoft .NET platform, .NET MAUI and Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I create software to help solve real business problems, and provide better technical insights for organizations and decision-makers.
+
+Looking to collaborate on a project?  Let's connect on [LinkedIn](https://www.parmjitv.com).
+
+Happy Coding,
+
+Parmjit V.
